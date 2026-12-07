@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simon-cmsplot"
+version = "0.1.0"
+description = "CMS-style histogram plots with propagated uncertainties, ratio pads and a process registry (mplhep, hist)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Simon Rothman", email = "simon.rothman@cern.ch"}]
+requires-python = ">=3.12"
+# Lower bounds are the versions tested (Python 3.13 and 3.14; coffea-almalinux9:2026.11.0 container).
+dependencies = ["hist>=2.12", "matplotlib>=3.11", "mplhep>=1.3.3", "numpy>=2.5", "pyyaml>=6"]
+
+[project.urls]
+Repository = "https://github.com/ssrothman/simon-cmsplot"
+
+[tool.setuptools.packages.find]
+where = ["src"]
